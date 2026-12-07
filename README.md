@@ -1,2 +1,2 @@
 nest js
-next js install 
+next js install larp
